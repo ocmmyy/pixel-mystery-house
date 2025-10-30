@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Noir Manor",
+  "description": "A classic 'mystery house' style adventure game. Explore a spooky manor, gather clues, and solve a murder. Each command generates a new scene with 3D pixel art.",
+  "requestFramePermissions": []
+}
